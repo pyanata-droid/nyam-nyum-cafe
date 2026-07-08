@@ -1,0 +1,411 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================
+   NYAM NYUM CAFE - GALAXY
+========================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#07111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#3b82f6;
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#60a5fa;
+
+}
+
+/* GLASS */
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+}
+
+/* INPUT */
+
+.input{
+
+    width:100%;
+
+    padding:15px 20px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.input::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+.input:focus{
+
+    outline:none;
+
+    border-color:#38bdf8;
+
+    box-shadow:0 0 20px rgba(56,189,248,.4);
+
+}
+
+/* BUTTON */
+
+.btn-biru{
+
+    background:linear-gradient(135deg,#2563eb,#0ea5e9);
+
+    color:white;
+
+    font-weight:700;
+
+    border-radius:18px;
+
+    padding:14px;
+
+    transition:.3s;
+
+}
+
+.btn-biru:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(37,99,235,.4);
+
+}
+
+/* CARD */
+
+.card{
+
+    border-radius:30px;
+
+    background:white;
+
+    box-shadow:
+
+    0 20px 60px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/* TABLE */
+
+table{
+
+    border-collapse:collapse;
+
+    width:100%;
+
+}
+
+table thead{
+
+    background:#eff6ff;
+
+}
+
+table th{
+
+    padding:18px;
+
+    font-weight:700;
+
+}
+
+table td{
+
+    padding:18px;
+
+    border-bottom:1px solid #e2e8f0;
+
+}
+
+/* MENU */
+
+.menu{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+}
+
+.menu:hover{
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+}
+
+.menu.active{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+/* BADGE */
+
+.badge{
+
+    padding:5px 14px;
+
+    border-radius:999px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+}
+
+.badge-biru{
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+}
+
+.badge-hijau{
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+}
+
+.badge-merah{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+}
+
+/* ANIMATION */
+
+@keyframes naik{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.muncul{
+
+    animation:naik .8s ease;
+
+}
+
+/* SHADOW */
+
+.shadow-biru{
+
+    box-shadow:
+
+    0 20px 60px rgba(37,99,235,.30);
+
+}
+form>div{
+
+    transition:.4s;
+    
+    }
+    
+    form>div:hover{
+    
+    transform:translateY(-4px);
+    
+    }
+    
+    button{
+    
+    transition:.35s;
+    
+    }
+    
+    button:hover{
+    
+    transform:scale(1.03);
+    
+    }
+    
+    input{
+    
+    transition:.35s;
+    
+    }
+    
+    input:hover{
+    
+    border-color:#67e8f9;
+    
+    }
+    @keyframes muncul{
+
+        0%{
+        
+        opacity:0;
+        
+        transform:translateY(60px);
+        
+        }
+        
+        100%{
+        
+        opacity:1;
+        
+        transform:translateY(0);
+        
+        }
+        
+        }
+        
+        .glass-login{
+
+            width:420px;
+        
+            border-radius:32px;
+        
+            background:rgba(255,255,255,.08);
+        
+            border:1px solid rgba(255,255,255,.15);
+        
+            backdrop-filter:blur(18px);
+        
+            -webkit-backdrop-filter:blur(18px);
+        
+            box-shadow:
+            0 20px 70px rgba(0,0,0,.45),
+            0 0 35px rgba(59,130,246,.18);
+        
+            animation:muncul .7s ease;
+        
+        }
+        
+        @keyframes muncul{
+        
+        from{
+        
+        opacity:0;
+        transform:translateY(40px) scale(.95);
+        
+        }
+        
+        to{
+        
+        opacity:1;
+        transform:translateY(0) scale(1);
+        
+        }
+        
+        }
+        
+        .stars{
+        
+        position:fixed;
+        inset:0;
+        pointer-events:none;
+        background-image:
+        radial-gradient(white 1px,transparent 1px),
+        radial-gradient(#8ec5ff 1px,transparent 1px);
+        
+        background-size:120px 120px,180px 180px;
+        
+        background-position:0 0,50px 50px;
+        
+        animation:bintang 40s linear infinite;
+        
+        opacity:.45;
+        
+        }
+        
+        @keyframes bintang{
+        
+        from{
+        
+        transform:translateY(0);
+        
+        }
+        
+        to{
+        
+        transform:translateY(-300px);
+        
+        }
+        
+        }
